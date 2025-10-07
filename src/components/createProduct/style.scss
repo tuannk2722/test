@@ -1,0 +1,39 @@
+.modal {
+    display: flex;
+    position: fixed;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.addProduct {
+    background-color: #fff;
+    // color: #000;
+    max-width: fit-content;
+    margin-top: 10%;
+    max-height: fit-content;
+    // box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    position: relative;
+
+    // &__content {
+    //     width: 100%;
+    //     margin: 20px 0px;
+
+    //     &-input {
+    //         width: 60%;
+    //         float: right;
+    //     }
+    // }
+
+    &__btn {
+        margin-top: 50px;
+
+        &-close {
+            position: absolute;
+            top: -15px;
+            right: 0;
+            font-size: 30px;
+            cursor: pointer;
+        }
+    }
+}
